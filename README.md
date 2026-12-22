@@ -4,6 +4,11 @@
 ## Overview
 This repository implements a supervised machine learning pipeline to Predicts whether a credit applicant is likely to repay or default using billing history, repayment behavior, and credit utilization features, comparing Logistic Regression, Decision Tree, and Random Forest models.
 
+## Features & How It Works
+- **Inputs & Engineered Signals:** Credit limit capacity, 6-month bill/payment totals and averages, payment-to-bill ratio, average credit utilization, and delinquency summary features.
+- **Pipeline:** `ColumnTransformer` + `Pipeline` with imputation, scaling/encoding, and stratified train/test splitting with class balancing.
+- **Models Compared:** Logistic Regression, Decision Tree, and Random Forest.
+
 ## Structure
 ```text
 CodeAlpha_CreditScoringModel/
