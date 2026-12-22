@@ -1,5 +1,5 @@
 # CodeAlpha_CreditScoringModel
-# Credit Scoring Model — CodeAlpha ML Internship (Task 1)
+# Credit Scoring Model — CodeAlpha ML Internship
 
 ## Overview
 This repository implements a supervised machine learning pipeline to predict an applicant's creditworthiness using credit limit capacity, 6-month billing and repayment history, credit utilization, and delinquency indicators[cite: 1]. When a supported CSV dataset (such as `default_of_credit_card_clients.csv` with target `default payment next month`) is present in `data/`, the pipeline trains on that dataset; otherwise, it falls back to a synthetic financial credit dataset.
